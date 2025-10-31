@@ -1,0 +1,6 @@
+aiohttp
+yfinance
+openai
+python-dotenv
+pandas
+numpy
